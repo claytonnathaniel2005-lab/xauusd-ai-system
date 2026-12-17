@@ -1,107 +1,143 @@
 {
   "instrument": "XAU/USD",
   "provider": "Twelve Data",
-  "retrieved_utc": "2026-12-17T16:58:12.678117+00:00",
+  "retrieved_utc": "2026-12-17T21:08:59.373521+00:00",
   "on_demand_request": null,
-  "latest_price": 3679.041,
+  "latest_price": 3701.236,
   "quote_timestamp_utc": null,
   "quote_status": "retrieved_from_price_endpoint_timestamp_unknown",
   "last_closed_1min": {
-    "start_utc": "2026-12-17T16:56:00+00:00",
-    "close_utc": "2026-12-17T16:57:00+00:00",
-    "open": 3679.674,
-    "high": 3679.988,
-    "low": 3679.499,
-    "close": 3679.957,
-    "age_minutes_at_generation": 1.2
+    "start_utc": "2026-12-17T21:07:00+00:00",
+    "close_utc": "2026-12-17T21:08:00+00:00",
+    "open": 3702.334,
+    "high": 3702.515,
+    "low": 3701.079,
+    "close": 3702.454,
+    "age_minutes_at_generation": 1.0
   },
   "minute_data_status": "fresh_at_generation",
-  "recent_unrevisited_m1_fvg_candidates": [],
+  "recent_unrevisited_m1_fvg_candidates": [
+    {
+      "formed_utc": "2026-12-17T17:02:00+00:00",
+      "direction": "bullish",
+      "low": 3682.136,
+      "high": 3682.891,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T17:34:00+00:00",
+      "direction": "bullish",
+      "low": 3696.008,
+      "high": 3696.381,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T20:45:00+00:00",
+      "direction": "bearish",
+      "low": 3711.192,
+      "high": 3711.227,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T20:46:00+00:00",
+      "direction": "bearish",
+      "low": 3710.224,
+      "high": 3710.23,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T20:47:00+00:00",
+      "direction": "bearish",
+      "low": 3709.806,
+      "high": 3709.887,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T20:48:00+00:00",
+      "direction": "bearish",
+      "low": 3709.282,
+      "high": 3709.289,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T20:49:00+00:00",
+      "direction": "bearish",
+      "low": 3708.251,
+      "high": 3708.664,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T21:03:00+00:00",
+      "direction": "bearish",
+      "low": 3704.03,
+      "high": 3704.29,
+      "status": "not subsequently touched by available bars"
+    }
+  ],
   "confirmed_m1_fractal_pivots_not_protected_swings": {
     "confirmed_fractal_highs": [
       {
-        "time_utc": "2026-12-17T16:24:00+00:00",
-        "price": 3681.06
+        "time_utc": "2026-12-17T20:03:00+00:00",
+        "price": 3716.479
       },
       {
-        "time_utc": "2026-12-17T16:33:00+00:00",
-        "price": 3678.229
+        "time_utc": "2026-12-17T20:13:00+00:00",
+        "price": 3710.58
       },
       {
-        "time_utc": "2026-12-17T16:40:00+00:00",
-        "price": 3679.311
+        "time_utc": "2026-12-17T20:19:00+00:00",
+        "price": 3710.653
       },
       {
-        "time_utc": "2026-12-17T16:46:00+00:00",
-        "price": 3680.311
+        "time_utc": "2026-12-17T20:28:00+00:00",
+        "price": 3711.816
       },
       {
-        "time_utc": "2026-12-17T16:49:00+00:00",
-        "price": 3678.634
+        "time_utc": "2026-12-17T20:38:00+00:00",
+        "price": 3712.504
       },
       {
-        "time_utc": "2026-12-17T16:54:00+00:00",
-        "price": 3680.259
+        "time_utc": "2026-12-17T20:57:00+00:00",
+        "price": 3706.174
       }
     ],
     "confirmed_fractal_lows": [
       {
-        "time_utc": "2026-12-17T16:15:00+00:00",
-        "price": 3673.33
+        "time_utc": "2026-12-17T20:17:00+00:00",
+        "price": 3707.686
       },
       {
-        "time_utc": "2026-12-17T16:29:00+00:00",
-        "price": 3673.095
+        "time_utc": "2026-12-17T20:23:00+00:00",
+        "price": 3706.174
       },
       {
-        "time_utc": "2026-12-17T16:38:00+00:00",
-        "price": 3675.704
+        "time_utc": "2026-12-17T20:30:00+00:00",
+        "price": 3707.686
       },
       {
-        "time_utc": "2026-12-17T16:43:00+00:00",
-        "price": 3677.011
+        "time_utc": "2026-12-17T20:36:00+00:00",
+        "price": 3709.041
       },
       {
-        "time_utc": "2026-12-17T16:47:00+00:00",
-        "price": 3675.119
+        "time_utc": "2026-12-17T20:52:00+00:00",
+        "price": 3703.704
       },
       {
-        "time_utc": "2026-12-17T16:51:00+00:00",
-        "price": 3676.299
+        "time_utc": "2026-12-17T20:56:00+00:00",
+        "price": 3703.766
       }
     ]
   },
   "last_closed_5min": {
-    "start_utc": "2026-12-17T16:50:00+00:00",
-    "close_utc": "2026-12-17T16:55:00+00:00",
-    "open": 3678.06,
-    "high": 3680.259,
-    "low": 3676.299,
-    "close": 3680.076,
-    "age_minutes_at_generation": 3.2
+    "start_utc": "2026-12-17T21:00:00+00:00",
+    "close_utc": "2026-12-17T21:05:00+00:00",
+    "open": 3705.685,
+    "high": 3705.685,
+    "low": 3701.647,
+    "close": 3701.749,
+    "age_minutes_at_generation": 4.0
   },
   "recent_unrevisited_m5_fvg_candidates": [
-    {
-      "formed_utc": "2026-12-15T20:15:00+00:00",
-      "direction": "bearish",
-      "low": 3716.531,
-      "high": 3720.653,
-      "status": "not subsequently touched by available bars"
-    },
-    {
-      "formed_utc": "2026-12-15T20:20:00+00:00",
-      "direction": "bearish",
-      "low": 3715.676,
-      "high": 3715.953,
-      "status": "not subsequently touched by available bars"
-    },
-    {
-      "formed_utc": "2026-12-15T21:40:00+00:00",
-      "direction": "bearish",
-      "low": 3707.545,
-      "high": 3708.214,
-      "status": "not subsequently touched by available bars"
-    },
     {
       "formed_utc": "2026-12-16T18:45:00+00:00",
       "direction": "bullish",
@@ -117,64 +153,78 @@
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-17T13:35:00+00:00",
+      "formed_utc": "2026-12-17T17:20:00+00:00",
+      "direction": "bullish",
+      "low": 3688.994,
+      "high": 3689.492,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T17:35:00+00:00",
+      "direction": "bullish",
+      "low": 3693.035,
+      "high": 3697.815,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-17T20:50:00+00:00",
       "direction": "bearish",
-      "low": 3685.549,
-      "high": 3686.636,
+      "low": 3707.127,
+      "high": 3710.23,
       "status": "not subsequently touched by available bars"
     }
   ],
   "confirmed_fractal_pivots_not_protected_swings": {
     "confirmed_fractal_highs": [
       {
-        "time_utc": "2026-12-17T13:25:00+00:00",
-        "price": 3693.468
+        "time_utc": "2026-12-17T17:15:00+00:00",
+        "price": 3694.399
       },
       {
-        "time_utc": "2026-12-17T14:30:00+00:00",
-        "price": 3675.525
+        "time_utc": "2026-12-17T18:30:00+00:00",
+        "price": 3719.88
       },
       {
-        "time_utc": "2026-12-17T14:55:00+00:00",
-        "price": 3676.372
+        "time_utc": "2026-12-17T19:00:00+00:00",
+        "price": 3710.575
       },
       {
-        "time_utc": "2026-12-17T15:15:00+00:00",
-        "price": 3676.834
+        "time_utc": "2026-12-17T19:40:00+00:00",
+        "price": 3713.469
       },
       {
-        "time_utc": "2026-12-17T15:50:00+00:00",
-        "price": 3677.417
+        "time_utc": "2026-12-17T20:00:00+00:00",
+        "price": 3716.479
       },
       {
-        "time_utc": "2026-12-17T16:20:00+00:00",
-        "price": 3681.06
+        "time_utc": "2026-12-17T20:35:00+00:00",
+        "price": 3712.504
       }
     ],
     "confirmed_fractal_lows": [
       {
-        "time_utc": "2026-12-17T14:10:00+00:00",
-        "price": 3664.01
+        "time_utc": "2026-12-17T16:45:00+00:00",
+        "price": 3675.119
       },
       {
-        "time_utc": "2026-12-17T14:30:00+00:00",
-        "price": 3666.293
+        "time_utc": "2026-12-17T17:15:00+00:00",
+        "price": 3686.318
       },
       {
-        "time_utc": "2026-12-17T15:05:00+00:00",
-        "price": 3661.931
+        "time_utc": "2026-12-17T18:40:00+00:00",
+        "price": 3702.881
       },
       {
-        "time_utc": "2026-12-17T15:25:00+00:00",
-        "price": 3663.649
+        "time_utc": "2026-12-17T19:30:00+00:00",
+        "price": 3706.174
       },
       {
-        "time_utc": "2026-12-17T15:45:00+00:00",
-        "price": 3667.444
+        "time_utc": "2026-12-17T19:50:00+00:00",
+        "price": 3709.952
       },
       {
-        "time_utc": "2026-12-17T16:25:00+00:00",
-        "price": 3673.095
+        "time_utc": "2026-12-17T20:20:00+00:00",
+        "price": 3706.174
       }
     ]
   },
@@ -234,12 +284,12 @@
       "start_new_york": "2026-12-17T08:00:00-05:00",
       "end_new_york": "2026-12-17T15:00:00-05:00",
       "expected_m5_bars": 84,
-      "bars_seen": 47,
-      "status": "forming",
+      "bars_seen": 84,
+      "status": "complete",
       "open": 3687.193,
-      "high": 3697.678,
+      "high": 3719.88,
       "low": 3661.931,
-      "close": 3680.076
+      "close": 3713.483
     },
     "model_status": "study_only; unconfirmed without HTF key-level and CISD validation",
     "entry_signal": "NO TRADE (CISD, protected swing and >=2R entry not verified)",
