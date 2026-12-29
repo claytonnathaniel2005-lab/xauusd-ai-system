@@ -1,141 +1,141 @@
 {
   "instrument": "XAU/USD",
   "provider": "Twelve Data",
-  "retrieved_utc": "2026-12-29T12:04:43.985597+00:00",
+  "retrieved_utc": "2026-12-29T19:52:39.614005+00:00",
   "on_demand_request": null,
-  "latest_price": 3589.891,
+  "latest_price": 3542.331,
   "quote_timestamp_utc": null,
   "quote_status": "retrieved_from_price_endpoint_timestamp_unknown",
   "last_closed_1min": {
-    "start_utc": "2026-12-29T12:03:00+00:00",
-    "close_utc": "2026-12-29T12:04:00+00:00",
-    "open": 3589.738,
-    "high": 3589.974,
-    "low": 3589.682,
-    "close": 3589.699,
+    "start_utc": "2026-12-29T19:51:00+00:00",
+    "close_utc": "2026-12-29T19:52:00+00:00",
+    "open": 3542.209,
+    "high": 3542.406,
+    "low": 3542.08,
+    "close": 3542.118,
     "age_minutes_at_generation": 0.7
   },
   "minute_data_status": "fresh_at_generation",
   "recent_unrevisited_m1_fvg_candidates": [
     {
-      "formed_utc": "2026-12-29T09:34:00+00:00",
+      "formed_utc": "2026-12-29T17:28:00+00:00",
       "direction": "bearish",
-      "low": 3612.495,
-      "high": 3612.678,
+      "low": 3557.589,
+      "high": 3557.657,
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T10:05:00+00:00",
+      "formed_utc": "2026-12-29T17:29:00+00:00",
       "direction": "bearish",
-      "low": 3609.68,
-      "high": 3609.717,
+      "low": 3556.983,
+      "high": 3557.197,
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T10:11:00+00:00",
+      "formed_utc": "2026-12-29T17:40:00+00:00",
       "direction": "bearish",
-      "low": 3609.086,
-      "high": 3609.102,
+      "low": 3553.706,
+      "high": 3553.774,
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T10:26:00+00:00",
+      "formed_utc": "2026-12-29T17:41:00+00:00",
       "direction": "bearish",
-      "low": 3604.89,
-      "high": 3604.985,
+      "low": 3553.212,
+      "high": 3553.408,
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T11:48:00+00:00",
+      "formed_utc": "2026-12-29T18:42:00+00:00",
       "direction": "bearish",
-      "low": 3593.691,
-      "high": 3593.762,
+      "low": 3549.194,
+      "high": 3549.283,
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T11:49:00+00:00",
+      "formed_utc": "2026-12-29T18:43:00+00:00",
       "direction": "bearish",
-      "low": 3593.384,
-      "high": 3593.503,
+      "low": 3548.749,
+      "high": 3548.856,
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T11:53:00+00:00",
-      "direction": "bearish",
-      "low": 3591.858,
-      "high": 3592.02,
-      "status": "not subsequently touched by available bars"
-    },
-    {
-      "formed_utc": "2026-12-29T12:01:00+00:00",
+      "formed_utc": "2026-12-29T19:43:00+00:00",
       "direction": "bullish",
-      "low": 3589.565,
-      "high": 3589.617,
+      "low": 3539.447,
+      "high": 3539.5,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-29T19:46:00+00:00",
+      "direction": "bullish",
+      "low": 3540.567,
+      "high": 3540.626,
       "status": "not subsequently touched by available bars"
     }
   ],
   "confirmed_m1_fractal_pivots_not_protected_swings": {
     "confirmed_fractal_highs": [
       {
-        "time_utc": "2026-12-29T11:12:00+00:00",
-        "price": 3595.7
+        "time_utc": "2026-12-29T18:53:00+00:00",
+        "price": 3546.728
       },
       {
-        "time_utc": "2026-12-29T11:31:00+00:00",
-        "price": 3592.991
+        "time_utc": "2026-12-29T18:59:00+00:00",
+        "price": 3547.939
       },
       {
-        "time_utc": "2026-12-29T11:36:00+00:00",
-        "price": 3594.795
+        "time_utc": "2026-12-29T19:03:00+00:00",
+        "price": 3547.023
       },
       {
-        "time_utc": "2026-12-29T11:41:00+00:00",
-        "price": 3595.386
+        "time_utc": "2026-12-29T19:18:00+00:00",
+        "price": 3545.214
       },
       {
-        "time_utc": "2026-12-29T11:45:00+00:00",
-        "price": 3595.182
+        "time_utc": "2026-12-29T19:33:00+00:00",
+        "price": 3543.585
       },
       {
-        "time_utc": "2026-12-29T12:00:00+00:00",
-        "price": 3590.149
+        "time_utc": "2026-12-29T19:47:00+00:00",
+        "price": 3542.958
       }
     ],
     "confirmed_fractal_lows": [
       {
-        "time_utc": "2026-12-29T11:07:00+00:00",
-        "price": 3592.599
+        "time_utc": "2026-12-29T18:56:00+00:00",
+        "price": 3546.192
       },
       {
-        "time_utc": "2026-12-29T11:22:00+00:00",
-        "price": 3588.603
+        "time_utc": "2026-12-29T19:08:00+00:00",
+        "price": 3543.335
       },
       {
-        "time_utc": "2026-12-29T11:25:00+00:00",
-        "price": 3589.075
+        "time_utc": "2026-12-29T19:15:00+00:00",
+        "price": 3543.953
       },
       {
-        "time_utc": "2026-12-29T11:32:00+00:00",
-        "price": 3590.02
+        "time_utc": "2026-12-29T19:23:00+00:00",
+        "price": 3542.327
       },
       {
-        "time_utc": "2026-12-29T11:44:00+00:00",
-        "price": 3591.437
+        "time_utc": "2026-12-29T19:28:00+00:00",
+        "price": 3541.153
       },
       {
-        "time_utc": "2026-12-29T11:57:00+00:00",
-        "price": 3587.573
+        "time_utc": "2026-12-29T19:35:00+00:00",
+        "price": 3537.444
       }
     ]
   },
   "last_closed_5min": {
-    "start_utc": "2026-12-29T11:55:00+00:00",
-    "close_utc": "2026-12-29T12:00:00+00:00",
-    "open": 3589.93,
-    "high": 3589.93,
-    "low": 3587.573,
-    "close": 3589.256,
-    "age_minutes_at_generation": 4.7
+    "start_utc": "2026-12-29T19:45:00+00:00",
+    "close_utc": "2026-12-29T19:50:00+00:00",
+    "open": 3539.922,
+    "high": 3542.958,
+    "low": 3539.922,
+    "close": 3541.989,
+    "age_minutes_at_generation": 2.7
   },
   "recent_unrevisited_m5_fvg_candidates": [
     {
@@ -181,64 +181,71 @@
       "status": "not subsequently touched by available bars"
     },
     {
-      "formed_utc": "2026-12-29T11:55:00+00:00",
+      "formed_utc": "2026-12-29T14:40:00+00:00",
       "direction": "bearish",
-      "low": 3589.93,
-      "high": 3591.959,
+      "low": 3583.202,
+      "high": 3585.257,
+      "status": "not subsequently touched by available bars"
+    },
+    {
+      "formed_utc": "2026-12-29T17:30:00+00:00",
+      "direction": "bearish",
+      "low": 3556.245,
+      "high": 3556.82,
       "status": "not subsequently touched by available bars"
     }
   ],
   "confirmed_fractal_pivots_not_protected_swings": {
     "confirmed_fractal_highs": [
       {
-        "time_utc": "2026-12-29T07:25:00+00:00",
-        "price": 3621.089
+        "time_utc": "2026-12-29T16:05:00+00:00",
+        "price": 3566.843
       },
       {
-        "time_utc": "2026-12-29T08:20:00+00:00",
-        "price": 3621.169
+        "time_utc": "2026-12-29T16:25:00+00:00",
+        "price": 3563.848
       },
       {
-        "time_utc": "2026-12-29T08:40:00+00:00",
-        "price": 3623.32
+        "time_utc": "2026-12-29T17:20:00+00:00",
+        "price": 3559.936
       },
       {
-        "time_utc": "2026-12-29T09:10:00+00:00",
-        "price": 3618.605
+        "time_utc": "2026-12-29T18:10:00+00:00",
+        "price": 3552.658
       },
       {
-        "time_utc": "2026-12-29T10:55:00+00:00",
-        "price": 3596.734
+        "time_utc": "2026-12-29T18:30:00+00:00",
+        "price": 3551.886
       },
       {
-        "time_utc": "2026-12-29T11:40:00+00:00",
-        "price": 3595.386
+        "time_utc": "2026-12-29T19:15:00+00:00",
+        "price": 3545.214
       }
     ],
     "confirmed_fractal_lows": [
       {
-        "time_utc": "2026-12-29T08:30:00+00:00",
-        "price": 3616.767
+        "time_utc": "2026-12-29T16:05:00+00:00",
+        "price": 3560.718
       },
       {
-        "time_utc": "2026-12-29T08:55:00+00:00",
-        "price": 3613.631
+        "time_utc": "2026-12-29T16:30:00+00:00",
+        "price": 3554.924
       },
       {
-        "time_utc": "2026-12-29T09:30:00+00:00",
-        "price": 3609.848
+        "time_utc": "2026-12-29T16:55:00+00:00",
+        "price": 3552.65
       },
       {
-        "time_utc": "2026-12-29T09:50:00+00:00",
-        "price": 3605.553
+        "time_utc": "2026-12-29T17:50:00+00:00",
+        "price": 3547.704
       },
       {
-        "time_utc": "2026-12-29T10:40:00+00:00",
-        "price": 3585.257
+        "time_utc": "2026-12-29T18:15:00+00:00",
+        "price": 3549.576
       },
       {
-        "time_utc": "2026-12-29T11:20:00+00:00",
-        "price": 3588.603
+        "time_utc": "2026-12-29T19:35:00+00:00",
+        "price": 3537.444
       }
     ]
   },
@@ -260,7 +267,12 @@
       "end_ny": "2026-12-29T05:00:00-05:00"
     },
     "ny_am_indicator_window_09_30_11_00_ET": {
-      "status": "not observed yet or not in returned history"
+      "status": "complete",
+      "high": 3591.679,
+      "low": 3560.366,
+      "bars_seen": 18,
+      "start_ny": "2026-12-29T09:30:00-05:00",
+      "end_ny": "2026-12-29T11:00:00-05:00"
     }
   },
   "ttrades_daily_profile": {
@@ -282,38 +294,53 @@
       "start_new_york": "2026-12-29T01:00:00-05:00",
       "end_new_york": "2026-12-29T08:00:00-05:00",
       "expected_m5_bars": 84,
-      "bars_seen": 72,
-      "status": "forming",
+      "bars_seen": 84,
+      "status": "complete",
       "open": 3613.717,
       "high": 3623.32,
       "low": 3585.257,
-      "close": 3589.256
+      "close": 3588.79
     },
     "new_york_08_00_et": {
       "start_new_york": "2026-12-29T08:00:00-05:00",
       "end_new_york": "2026-12-29T15:00:00-05:00",
       "expected_m5_bars": 84,
-      "bars_seen": 0,
-      "status": "not_started"
+      "bars_seen": 82,
+      "status": "forming",
+      "open": 3587.977,
+      "high": 3599.323,
+      "low": 3537.444,
+      "close": 3541.989
     },
     "model_status": "study_only; unconfirmed without HTF key-level and CISD validation",
     "entry_signal": "NO TRADE (CISD, protected swing and >=2R entry not verified)",
     "invalidation_note": "A TTrades 18:00/01:00 continuation profile needs the correct opposing swing and 01:00 candle close for its 50% invalidation. Those swings are NOT verified by generic fractal pivots.",
     "scenario_candidates": [
       {
-        "profile": "Asia or London reversal -> NY continuation",
-        "requirement": "Confirm meaningful HTF swing, London reaction and a real CISD on M5/M15."
+        "profile": "Seek and Destroy warning / possible NY range",
+        "reason": "London 7h traded through BOTH sides of Asia 7h range; this alone is not proof of chop.",
+        "ny_confirmation": "Watch for failed directional breakouts and rotation toward London equilibrium.",
+        "action": "NO TRADE until an independent directional HTF setup and CISD emerge."
       },
       {
-        "profile": "NY reversal / NY manipulation",
-        "requirement": "Wait for NY to sweep a session range or reach an untouched HTF PD array, then confirm CISD."
+        "profile": "Bearish London Reversal -> NY bearish continuation (candidate)",
+        "reason": "London traded above Asia 7h high, rejected, and finished down.",
+        "ny_confirmation": "Require HTF resistance/swing context plus real bearish CISD; then NY lower-high continuation.",
+        "invalidation": "Sustained trade above the London reversal high weakens the idea."
       },
       {
-        "profile": "Seek and Destroy / NO TRADE",
-        "requirement": "Watch for both-sided liquidity raids, failed expansions and nearby major news."
+        "profile": "Alternative NY reversal watch",
+        "reason": "Only applicable if London did NOT complete a valid reversal at a relevant HTF key level.",
+        "ny_confirmation": "NY must reach/sweep the missing HTF level, reject, and print confirmed CISD."
       }
     ],
-    "stage": "preliminary / wait for 01:00-08:00 ET London 7h candle close"
+    "stage": "London 7h closed; NY scenarios still conditional",
+    "mechanical_observations": {
+      "london_took_asia_7h_high": true,
+      "london_took_asia_7h_low": true,
+      "london_range_equilibrium": 3604.289,
+      "london_body_direction": "down"
+    }
   },
   "data_status": "fresh_at_generation",
   "warnings": [
